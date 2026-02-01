@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.pt
+*.pth
+data/
+*.mp4
+*.avi
+*.mov
+.streamlit/
+*.pickle
+*.pkl
